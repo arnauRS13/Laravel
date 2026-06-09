@@ -13,7 +13,7 @@ use Illuminate\View\View;
 class ProfileController extends Controller
 {
     /**
-     * Display the user's profile form.
+     * Mostra el formulari de perfil de lusuari.
      */
     public function edit(Request $request): View
     {
@@ -23,7 +23,7 @@ class ProfileController extends Controller
     }
 
     /**
-     * Update the user's profile information.
+     * Actualitza la informacio de perfil de lusuari.
      */
     public function update(ProfileUpdateRequest $request): RedirectResponse
     {
@@ -51,7 +51,7 @@ class ProfileController extends Controller
     }
 
     /**
-     * Delete the user's account.
+     * Esborra el compte de lusuari.
      */
     public function destroy(Request $request): RedirectResponse
     {

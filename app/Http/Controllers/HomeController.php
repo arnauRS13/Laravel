@@ -5,6 +5,7 @@ namespace App\Http\Controllers;
 use App\Models\Image;
 use Illuminate\Support\Facades\Auth;
 
+// controlador principal per mostrar imatges i detalls
 class HomeController extends Controller
 {
     public function index()

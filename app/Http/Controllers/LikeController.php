@@ -5,6 +5,7 @@ namespace App\Http\Controllers;
 use App\Models\Like;
 use Illuminate\Support\Facades\Auth;
 
+// controlador per afegir o treure likes duna imatge
 class LikeController extends Controller
 {
     public function like($imageId)

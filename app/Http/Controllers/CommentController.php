@@ -6,6 +6,7 @@ use App\Models\Comment;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Auth;
 
+// controlador per gestionar comentaris dels usuaris
 class CommentController extends Controller
 {
     public function store(Request $request)

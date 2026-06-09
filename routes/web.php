@@ -7,6 +7,8 @@ use App\Http\Controllers\CommentController;
 use App\Http\Controllers\ImageController;
 use App\Http\Controllers\LikeController;
 
+// rutes de lapp per imatges, comentaris, likes i perfil
+
 Route::get('/', [HomeController::class, 'index'])->middleware('auth')->name('home');
 
 Route::get('/dashboard', function () {

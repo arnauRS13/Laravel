@@ -7,6 +7,7 @@ use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Auth;
 use Illuminate\Support\Facades\Storage;
 
+// controlador per gestionar les imatges pujar, editar i eliminar
 class ImageController extends Controller
 {
     public function store(Request $request)
